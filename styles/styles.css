@@ -1,0 +1,48 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: lightgrey;
+}
+
+.home-button{
+    background-color: white;
+    color:black;
+
+}
+
+
+
+.heading{
+    text-align: center;
+    margin-bottom:20px;
+    padding:10px;
+    
+
+
+}
+.borscht-image{
+    display:block;
+    padding:10px;
+    margin:0 auto 20px;
+    border: 1px black;
+}
+
+.description{
+   text-align: center;
+   margin-bottom: 20px;
+   padding:10px;
+    
+}
+
+.ingredients{
+    text-align: center;
+    margin-bottom: 20px;
+    padding:10px;
+}
+
+.steps{
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 10px;
+}
